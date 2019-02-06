@@ -1,5 +1,3 @@
-# FTP
-
 File Transfer Protocol
 
 ## Identification
@@ -17,7 +15,7 @@ File Transfer Protocol
 
 If enabled anyone can connect with FTP and login to the server 
 
-**Metasploit **
+**Metasploit**
 
 `use auxiliary/scanner/ftp/anonymous`
 
