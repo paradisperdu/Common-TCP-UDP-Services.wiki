@@ -1,4 +1,4 @@
-1. 21 FTP
+1. [21 FTP](https://github.com/paradisperdu/Common-TCP-Services/wiki/FTP)
 1. 22 SSH
 1. 23 Telnet
 1. 25 SMTP
