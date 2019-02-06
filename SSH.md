@@ -41,12 +41,14 @@ Store public key in ~/.ssh/authorized_keys
 
 ## Useful SSH Commands
 
-`ssh user@hostname` Standard login
-`ssh -p {port} user@hostname` Login with a non default port 
-`ssh -o "PubKeyAuthentication no" username@hostname` Login but ignore any saved keys 
-`ssh -i identity.pem username@hostname` Login with a pem file
-`ssh -L localport:localhost:remoteport username@hostname` Local port forwarding 
-`ssh -R remoteport:localhost:localport username@hostname` Remote port forwarding 
+| Command   | Description  |
+| ------------- | ------------- |
+| `ssh user@hostname` |  Standard login |
+| `ssh -p {port} user@hostname`  | Login with a non default port   |
+| `ssh -o "PubKeyAuthentication no" username@hostname` | Login but ignore any saved keys |
+| `ssh -i identity.pem username@hostname` |  Login with a pem file |
+| `ssh -L localport:localhost:remoteport username@hostname` | Local port forwarding  |
+| `ssh -R remoteport:localhost:localport username@hostname` |  Remote port forwarding  |
 
 ## Tools
 
