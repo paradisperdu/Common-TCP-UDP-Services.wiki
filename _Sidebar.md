@@ -1,6 +1,6 @@
 1. [21 FTP](https://github.com/paradisperdu/Common-TCP-Services/wiki/FTP)
 1. [22 SSH](https://github.com/paradisperdu/Common-TCP-Services/wiki/SSH)
-1. 23 Telnet
+1. [23 Telnet](https://github.com/paradisperdu/Common-TCP-Services/wiki/Telnet)
 1. 25 SMTP
 1. 49 TACAS
 1. 53 DNS
