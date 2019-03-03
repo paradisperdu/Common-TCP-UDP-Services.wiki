@@ -10,6 +10,7 @@
 1. 80 HTTP
 1. 88 Kerberos
 1. 107 RTelnet
+1. 111 RPC
 1. 115 SFTP
 1. 123 NTP
 1. 137 NETBIOS
