@@ -90,6 +90,12 @@ use post/windows/gather/enum_shares
 use auxiliary/scanner/smb/smb_enumshares
 ```
 
+- Using SMBClient
+
+```
+smbclient --list //blah.blah/ -U ""
+```
+
 
 
 ### SMB2
